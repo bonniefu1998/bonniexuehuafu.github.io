@@ -1,10 +1,8 @@
 ---
-title: "Human-AI Collaborative Learning System"
-permalink: /research-agenda/composing-system/
+title: "Human-AI Collaborative Learning Systems"
+permalink: /research-agenda/composing-systems/
 author_profile: true
 ---
-
-[← Research Agenda]({{ '/research-agenda/' | relative_url }}) · [Direction 02: Composing Analytics]({{ '/research-agenda/composing-analytics/' | relative_url }})
 
 **Research Direction 01 · Pedagogical and technological innovation**
 
@@ -104,3 +102,4 @@ stage.addEventListener('change',update);support.addEventListener('change',update
 My doctoral framework, composing process research, assessment expertise and learning design experience at YNOVA provide a foundation for defining pedagogically meaningful system behaviours and evaluating their educational consequences. I seek collaboration in computational pedagogical modelling, intelligent agent orchestration, learner modelling and adaptive system development.
 
 [Explore the complementary learning analytics research direction →]({{ '/research-agenda/composing-analytics/' | relative_url }})
+[← Research Agenda]({{ '/research-agenda/' | relative_url }})
