@@ -1,6 +1,6 @@
 ---
-permalink: /research-agenda/composing-analytics/
 title: "Multimodal Learning Analytics for Composing"
+permalink: /research-agenda/composing-analytics/
 author_profile: true
 ---
 
