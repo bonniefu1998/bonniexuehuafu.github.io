@@ -6,8 +6,8 @@ title_separator          : "-"
 name                     : &name "Bonnie Xuehua Fu"
 description              : &description "Research in second language writing, digital multimodal composing, and AI-supported language learning."
 url                      : "https://bonniefu1998.github.io"
-baseurl                  : ""
-repository               : "bonniefu1998/bonniefu1998.github.io"
+baseurl                  : "/bonniexuehuafu.github.io"
+repository               : "bonniefu1998/bonniexuehuafu.github.io"
 
 # Sidebar Profile
 author:
