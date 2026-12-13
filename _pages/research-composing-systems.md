@@ -102,4 +102,5 @@ stage.addEventListener('change',update);support.addEventListener('change',update
 My doctoral framework, composing process research, assessment expertise and learning design experience at YNOVA provide a foundation for defining pedagogically meaningful system behaviours and evaluating their educational consequences. I seek collaboration in computational pedagogical modelling, intelligent agent orchestration, learner modelling and adaptive system development.
 
 [Explore the complementary learning analytics research direction →]({{ '/research-agenda/composing-analytics/' | relative_url }})
+
 [← Research Agenda]({{ '/research-agenda/' | relative_url }})
