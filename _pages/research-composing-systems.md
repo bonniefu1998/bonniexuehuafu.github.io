@@ -1,6 +1,6 @@
 ---
-permalink: /research-agenda/composing-systems/
-title: "Intelligent Human–AI Collaborative Composing Systems"
+title: "Human-AI Collaborative Learning System"
+permalink: /research-agenda/composing-system/
 author_profile: true
 ---
 
