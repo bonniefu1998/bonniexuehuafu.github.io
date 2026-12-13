@@ -115,3 +115,5 @@ Automated recognition of behaviour is not equivalent to direct measurement of co
 My expertise in composing theory, event-based behavioural representation, ELAN annotation, human–GenAI role analysis, process mining and sequence analysis provides a basis for defining meaningful analytical constructs and validating computational interpretations. I seek collaboration in multimodal AI, automated event recognition, data fusion and explainable learning analytics.
 
 [Explore the complementary intelligent composing systems research direction →]({{ '/research-agenda/composing-systems/' | relative_url }})
+
+[← Back to Research Agenda]({{ '/research-agenda/' | relative_url }})
