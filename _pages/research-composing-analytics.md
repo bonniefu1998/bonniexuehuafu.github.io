@@ -4,8 +4,6 @@ permalink: /research-agenda/composing-analytics/
 author_profile: true
 ---
 
-[← Research Agenda]({{ '/research-agenda/' | relative_url }}) · [Direction 01: Composing Systems]({{ '/research-agenda/composing-systems/' | relative_url }})
-
 **Research Direction 02 · Computational and methodological innovation**
 
 ## Theory-driven Multimodal Learning Analytics for Human–AI Collaborative Composing and Capability Development
