@@ -132,178 +132,6 @@ Assessments will distinguish AI-assisted composition quality from independent le
 
 - **Pedagogical evaluation mechanisms:** developing approaches to assess the appropriateness, consistency and fidelity of AI-generated instructional decisions against expert-informed pedagogical criteria.
 
-### Interactive conceptual demonstration
-
-The following interactive examples illustrate how an expert-informed pedagogical decision model could select instructional support based on learners' composing activities and diagnosed learning needs.
-
-The demonstration represents a simplified conceptual model of pedagogical decision-making. The rules are illustrative rather than empirically derived or validated, and the demonstration is not a functioning AI tutor.
-
-<div style="border:1px solid #aebfcd;border-radius:6px;padding:16px;margin:1rem 0;">
-
-<p><strong>Expert-informed pedagogical decision model</strong></p>
-
-<label for="compose-stage"><strong>Composing activity</strong></label><br>
-<select id="compose-stage" style="max-width:100%;padding:6px;">
-<option>Planning</option>
-<option>Drafting</option>
-<option>Revising</option>
-</select>
-
-<br><br>
-
-<label for="compose-support"><strong>Illustrative instructional support need</strong></label><br>
-<select id="compose-support" style="max-width:100%;padding:6px;">
-<option>High</option>
-<option>Moderate</option>
-<option>Low</option>
-</select>
-
-<hr>
-
-<p><strong>Learning objective:</strong> <span id="compose-objective">Develop and organise relevant ideas independently.</span></p>
-
-<p><strong>Illustrative learner diagnosis:</strong> <span id="compose-diagnosis">Difficulty generating and organising relevant ideas.</span></p>
-
-<p><strong>Expert-informed pedagogical reasoning:</strong> <span id="compose-reasoning">The learner may benefit from explicit strategy modelling and graduated prompts.</span></p>
-
-<p><strong>Selected instructional strategy:</strong> <span id="compose-strategy">Strategy modelling and guided practice.</span></p>
-
-<p><strong>Proposed AI tutor action:</strong> <span id="compose-action" aria-live="polite">Demonstrate an idea-generation strategy, provide a partial example and guide the learner to develop their own ideas.</span></p>
-
-<p><strong>Expected learner action:</strong> <span id="compose-learner">Generate, select and organise personally relevant ideas.</span></p>
-
-<p><strong>Next instructional decision:</strong> <span id="compose-next">Check the learner's response and gradually reduce support if appropriate.</span></p>
-
-</div>
-
-<script>
-(function(){
-
-var stage = document.getElementById('compose-stage');
-var support = document.getElementById('compose-support');
-
-if (!stage || !support) return;
-
-var objectives = {
-    Planning: "Develop and organise relevant ideas independently.",
-    Drafting: "Construct meaningful and coherent compositions using appropriate composing strategies.",
-    Revising: "Identify and address composing problems through independent evaluation and revision."
-};
-
-var models = {
-    Planning: {
-        High: [
-            "Difficulty generating and organising relevant ideas.",
-            "The learner may benefit from explicit strategy modelling and graduated prompts.",
-            "Strategy modelling and guided practice.",
-            "Demonstrate an idea-generation strategy, provide a partial example and guide the learner to develop their own ideas.",
-            "Generate, select and organise personally relevant ideas.",
-            "Check the learner's response and gradually reduce support if appropriate."
-        ],
-        Moderate: [
-            "Relevant ideas are available but require elaboration or organisation.",
-            "Targeted questioning may help the learner extend existing ideas without taking over the planning process.",
-            "Contingent questioning and organisational scaffolding.",
-            "Ask targeted questions and provide a partial organisational framework.",
-            "Elaborate and organise existing ideas.",
-            "Evaluate the revised plan and determine whether further guidance is needed."
-        ],
-        Low: [
-            "The learner appears able to plan with limited instructional support.",
-            "Independent planning provides an opportunity to consolidate composing strategies.",
-            "Independent practice and reflective prompting.",
-            "Invite the learner to complete a plan independently before providing feedback.",
-            "Develop and evaluate an independent composition plan.",
-            "Review the completed plan and provide feedback where necessary."
-        ]
-    },
-    Drafting: {
-        High: [
-            "Difficulty translating intended meanings into appropriate textual or multimodal forms.",
-            "Explicit modelling may help the learner understand how composing strategies can be applied.",
-            "Strategy demonstration and guided composing.",
-            "Demonstrate a relevant composing strategy through a partial example and guide the learner to apply it.",
-            "Apply the demonstrated strategy to their own composition.",
-            "Evaluate the learner's application and adjust the level of instructional support."
-        ],
-        Moderate: [
-            "The learner demonstrates partial control of relevant composing strategies.",
-            "Targeted hints may support further development without replacing learner decision-making.",
-            "Focused scaffolding and elicitation.",
-            "Provide targeted prompts or hints addressing the identified composing difficulty.",
-            "Revise or extend the draft using their own decisions.",
-            "Check whether the learner can independently apply the strategy in a subsequent segment."
-        ],
-        Low: [
-            "The learner appears able to draft with limited instructional assistance.",
-            "Uninterrupted composing may support independent strategy application.",
-            "Independent composing and delayed feedback.",
-            "Encourage independent drafting and postpone feedback until a meaningful segment is completed.",
-            "Develop the composition independently.",
-            "Review the completed segment and identify any remaining learning needs."
-        ]
-    },
-    Revising: {
-        High: [
-            "Difficulty identifying or addressing problems in the composition.",
-            "Explicit diagnostic modelling may help the learner develop evaluation and revision strategies.",
-            "Diagnostic modelling and guided revision.",
-            "Demonstrate how to identify a composing problem and model a possible revision strategy.",
-            "Apply the demonstrated strategy to another part of the composition.",
-            "Assess whether the learner can identify similar problems with reduced support."
-        ],
-        Moderate: [
-            "The learner identifies some problems but requires support in addressing them.",
-            "Diagnostic feedback can direct attention while preserving learner responsibility for revision.",
-            "Focused feedback and guided self-revision.",
-            "Identify a composing issue, explain its significance and prompt the learner to propose a revision.",
-            "Generate, implement and evaluate a revision.",
-            "Evaluate the revision and provide additional support only where needed."
-        ],
-        Low: [
-            "The learner appears able to evaluate and revise independently.",
-            "Self-assessment provides an opportunity to strengthen independent revision strategies.",
-            "Independent evaluation and reflective feedback.",
-            "Invite the learner to evaluate the composition against relevant criteria before requesting feedback.",
-            "Identify, prioritise and address composing problems independently.",
-            "Review the learner's revisions and encourage reflection on transferable strategies."
-        ]
-    }
-};
-
-function update() {
-    var selected = models[stage.value][support.value];
-
-    document.getElementById('compose-objective').textContent =
-        objectives[stage.value];
-
-    document.getElementById('compose-diagnosis').textContent =
-        selected[0];
-
-    document.getElementById('compose-reasoning').textContent =
-        selected[1];
-
-    document.getElementById('compose-strategy').textContent =
-        selected[2];
-
-    document.getElementById('compose-action').textContent =
-        selected[3];
-
-    document.getElementById('compose-learner').textContent =
-        selected[4];
-
-    document.getElementById('compose-next').textContent =
-        selected[5];
-}
-
-stage.addEventListener('change', update);
-support.addEventListener('change', update);
-
-update();
-
-})();
-</script>
-
 ### Potential findings, deliverables and implications
 
 | Dimension | Potential outputs |
@@ -317,6 +145,23 @@ update();
 | Educational | Evidence-informed design principles for developing pedagogically grounded AI tutors and supporting increasingly independent composing practices |
 | Practical and societal | More accessible and scalable personalised composing instruction, with the potential to extend expert pedagogical support to broader learner populations |
 | Cross-disciplinary | Reusable methodological and computational approaches for modelling and operationalising pedagogical expertise in other disciplinary learning contexts |
+
+### Product vision and interactive demonstration
+
+**ComposeLab — An Expert-informed Intelligent Learning System for Composing Development**
+
+What might an intelligent learning system that operationalises expert writing tutors' pedagogical expertise look like in practice?
+
+ComposeLab illustrates a potential learner-facing product designed to make expert-informed composing instruction more personalised, accessible and scalable through generative AI.
+
+The interactive prototype demonstrates structured composing instruction, adaptive scaffolding, formative feedback and independent composing practice.
+
+<a href="{{ '/ra1-composer-tutor-demo.html' | relative_url }}" target="_blank" rel="noopener noreferrer" style="display:inline-block;background:#176b63;color:white;padding:12px 24px;border-radius:6px;text-decoration:none;font-weight:600;margin:10px 0;">
+Explore the Interactive Product Demo ↗
+</a>
+
+*Note: ComposeLab is a conceptual product prototype illustrating a proposed research and development direction. Its instructional interactions are simulated and have not yet been empirically validated.*
+
 
 ### My contribution and collaborative opportunities
 
