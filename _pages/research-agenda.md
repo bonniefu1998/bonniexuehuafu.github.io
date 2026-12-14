@@ -30,38 +30,39 @@ Language and multimodal composing constitute my initial empirical contexts, whil
 
 ## Integrated research agenda
 
-My research is organised around three complementary streams.
+My evolving research agenda centres on three complementary research directions.
 
 <div style="display:flex;flex-wrap:wrap;gap:12px;margin:1rem 0;">
-<div style="flex:1 1 180px;border:1px solid #aebfcd;border-top:4px solid #426b8a;padding:14px;border-radius:5px;"><strong>DESIGN</strong><p>Intelligent pedagogical design</p><small>How should humans learn with AI? Pedagogical representation, role allocation and adaptive scaffolding.</small></div>
-<div style="flex:1 1 180px;border:1px solid #aebfcd;border-top:4px solid #426b8a;padding:14px;border-radius:5px;"><strong>UNDERSTAND</strong><p>Human–AI learning processes and analytics</p><small>How do humans actually learn with AI? Event recognition, process modelling and learning diagnosis.</small></div>
+<div style="flex:1 1 180px;border:1px solid #aebfcd;border-top:4px solid #426b8a;padding:14px;border-radius:5px;"><strong>DESIGN</strong><p>Intelligent pedagogical design</p><small>How should humans work and learn with AI? Pedagogical representation, role allocation and adaptive scaffolding.</small></div>
+<div style="flex:1 1 180px;border:1px solid #aebfcd;border-top:4px solid #426b8a;padding:14px;border-radius:5px;"><strong>UNDERSTAND</strong><p>Human–AI learning processes and analytics</p><small>How do humans actually learn with AI? Pattern recognition, process modelling and learning diagnosis.</small></div>
 <div style="flex:1 1 180px;border:1px solid #aebfcd;border-top:4px solid #426b8a;padding:14px;border-radius:5px;"><strong>VALIDATE</strong><p>Learning outcomes and capability transfer</p><small>What do humans learn through AI collaboration? Independent performance, retention and transfer.</small></div>
 </div>
 
-Human–AI hybrid intelligence and collaborative competencies are cross-cutting interests. Research translation connects the three streams to the development of empirically grounded educational technologies.
 
-## Current research directions
+## Potential research directions
 
-### [01. Intelligent Human–AI Collaborative Composing Systems]({{ '/research-agenda/composing-systems/' | relative_url }})
+### [01. Intelligent Learning Systems for Human Composing Development]({{ '/research-agenda/composing-systems/' | relative_url }})
 
-Developing, implementing and evaluating pedagogically grounded intelligent composing environments that coordinate human and AI roles and foster composing capability development.
+Developing, implementing and evaluating pedagogically grounded intelligent learning environments that leverage human-AI collaboration to foster learners' composing knowledge, skills and strategies across linguistic and multimodal composing contexts.
 
-**Research keywords:** Computational pedagogical modelling · AI pedagogical agents · Adaptive scaffolding · Composing development
+**Research keywords:** Intelligent tutoring systems · AI pedagogical agents · Adaptive scaffolding · Composing development
 
 ### [02. Theory-driven Multimodal Learning Analytics for Composing]({{ '/research-agenda/composing-analytics/' | relative_url }})
 
 Developing computational approaches to recognise, model and interpret human–AI collaborative composing processes and investigate their relationships with composing quality and capability development.
 
-**Research keywords:** Multimodal AI · Automated annotation · Event representation · Process mining · Explainable learning analytics
+**Research keywords:** Multimodal learning analytics · Automated annotation · Pattern recognition · Process mining
 
 ## Research translation and impact
 
-I am interested in translating educational theory and empirical evidence into reusable computational models, analytical tools and intelligent learning environments. My experience in AI educational product development offers a practical foundation for connecting research with real-world design and implementation challenges.
+Currenly I am leading the learning design in YNOVA.ai (https://ynova.ai/), an educational technology startup developing research-informed bilingual AI tutoring systems. In this role, I lead the translation of educational theories and empirical research into AI-supported learning environments, personalised learning experiences, and assessment systems for English-as-second/foreign-language learning and international curriculum learning.
 
-Potential longer-term outputs include pedagogical engines, composing analytics tools, learning efficacy assessment frameworks and multimodal learning environments. Their educational effectiveness, technical feasibility and adoption conditions remain subjects for future investigation.
+My experience in AI educational product development offers a practical foundation for connecting research with real-world design and implementation challenges, and skills of working with technical expert teams.
+
+Potential longer-term outputs include pedagogical engines, composing analytics tools, learning performance assessment frameworks and multimodal learning environments. Their educational effectiveness, technical feasibility and adoption conditions remain subjects for future investigation.
 
 ## Interdisciplinary collaboration
 
-I welcome collaboration with researchers in artificial intelligence in education, computer science, learning analytics, human–computer interaction, learning sciences and applied linguistics. I bring expertise in composing pedagogy, theory-driven process analysis, educational intervention design and research-to-product translation, and seek complementary expertise in computational modelling, multimodal AI and intelligent system development.
+I appreciate the collaboration with researchers in artificial intelligence in education, computer science, learning analytics, human–computer interaction, learning sciences and applied linguistics. I bring expertise in composing pedagogy, theory-driven process analysis, educational intervention design and research-to-product translation, and seek complementary expertise in computational modelling, multimodal AI and intelligent system development.
 
 *The research directions presented here are prospective research concepts, not completed projects or validated systems.*
